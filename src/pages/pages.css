@@ -1,0 +1,18 @@
+.page-container {
+  padding: 80px 40px;
+  text-align: center;
+  background: #fff;
+}
+
+.page-container h1 {
+  color: #ff4f9a;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.page-container p {
+  color: #444;
+  font-size: 20px;
+  width: 70%;
+  margin: auto;
+}
